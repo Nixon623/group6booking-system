@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Express | Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    
+<nav>
+  <div class="logo">Royal Express</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="booking.html">Booking</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+    <h1 class="section-title">Online <span>Seat Booking</span></h1>
+    <p class="section-subtitle">Click a seat from the simple bus sketch, then submit your ticket.</p>
+
+    <div class="booking-wrapper">
+      <div class="card">
+        <h3>Passenger Details</h3>
+        <form id="bookingForm">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="Enter passenger name" required />
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="Example: 0712 345 678" required />
+
+          <label for="fromCity">From</label>
+          <select id="fromCity" required>
+            <option value="Dar es Salaam">Dar es Salaam</option>
+            <option value="Dodoma">Dodoma</option>
+            <option value="Arusha">Arusha</option>
+            <option value="Mwanza">Mwanza</option>
+            <option value="Mbeya">Mbeya</option>
+          </select>
+
+          <label for="toCity">To</label>
+          <select id="toCity" required>
+            <option value="Dodoma">Dodoma</option>
+            <option value="Dar es Salaam">Dar es Salaam</option>
+            <option value="Arusha">Arusha</option>
+            <option value="Mwanza">Mwanza</option>
+            <option value="Mbeya">Mbeya</option>
+          </select>
+
+          <label for="travelDate">Travel Date</label>
+          <input type="date" id="travelDate" required />
+
+          <label for="busType">Bus Type</label>
+          <select id="busType">
+            <option value="Normal Coach">Normal Coach - TZS 35,000</option>
+            <option value="Luxury Coach">Luxury Coach - TZS 45,000</option>
+            <option value="VIP Coach">VIP Coach - TZS 60,000</option>
+          </select>
+
+          <button type="submit" class="glow-btn">Submit Ticket</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Bus Seat Sketch</h3>
+        <div class="bus-front">FRONT / WINDSCREEN</div>
+        <div class="driver-row">
+          <div class="driver-seat">Driver</div>
+        </div>
+
+        <div class="seat-map" id="seatMap"></div>
+
+        <div class="legend">
+          <span><i class="box available-box"></i> Available</span>
+          <span><i class="box selected-box"></i> Selected</span>
+          <span><i class="box booked-box"></i> Booked</span>
+          <span><i class="box window-box"></i> Window Seat</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Booking Summary</h3>
+        <div class="summary-row"><span>Name</span><strong id="summaryName">Not entered</strong></div>
+        <div class="summary-row"><span>Route</span><strong id="summaryRoute">Not selected</strong></div>
+        <div class="summary-row"><span>Date</span><strong id="summaryDate">Not selected</strong></div>
+        <div class="summary-row"><span>Bus Type</span><strong id="summaryBus">Normal Coach</strong></div>
+        <div class="summary-row"><span>Seat Number</span><strong id="summarySeat">No seat</strong></div>
+        <div class="summary-row"><span>Seat Position</span><strong id="summaryPosition">No position</strong></div>
+        <div class="summary-row"><span>Fare</span><strong id="summaryFare">TZS 35,000</strong></div>
+
+        <div class="ticket-preview" id="ticketPreview">
+          <h4>Ticket Preview</h4>
+          <p class="small-text">
+            Select your details and choose a seat. Your ticket preview will appear here.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Royal Express. Student Project Demo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

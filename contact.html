@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Express | Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    
+<nav>
+  <div class="logo">Royal Express</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="booking.html">Booking</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+    <h1 class="section-title">Contact <span>Us</span></h1>
+    <p class="section-subtitle">This is a simple contact page for the transport booking project.</p>
+
+    <div class="card" style="max-width: 700px; margin: auto;">
+      <h3>Send Message</h3>
+      <form onsubmit="event.preventDefault(); alert('Message submitted successfully!');">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required />
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required />
+
+        <label>Message</label>
+        <textarea rows="6" placeholder="Write your message here..." required></textarea>
+
+        <button class="glow-btn">Submit Message</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Royal Express. Student Project Demo.</p>
+  </footer>
+</body>
+</html>

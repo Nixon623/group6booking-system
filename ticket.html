@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Express | Ticket</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    
+<nav>
+  <div class="logo">Royal Express</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="booking.html">Booking</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+    <div class="ticket-container">
+      <h1 class="section-title">Submitted <span>Ticket</span></h1>
+      <p class="section-subtitle">Your ticket has been submitted successfully.</p>
+
+      <div class="ticket">
+        <div class="ticket-header">
+          <h1>ROYAL EXPRESS</h1>
+          <p>Official Passenger Ticket</p>
+        </div>
+
+        <div class="ticket-body">
+          <div class="ticket-row"><span>Ticket ID</span><strong id="ticketId"></strong></div>
+          <div class="ticket-row"><span>Passenger Name</span><strong id="ticketName"></strong></div>
+          <div class="ticket-row"><span>Phone Number</span><strong id="ticketPhone"></strong></div>
+          <div class="ticket-row"><span>Route</span><strong id="ticketRoute"></strong></div>
+          <div class="ticket-row"><span>Travel Date</span><strong id="ticketDate"></strong></div>
+          <div class="ticket-row"><span>Bus Type</span><strong id="ticketBus"></strong></div>
+          <div class="ticket-row"><span>Seat Number</span><strong id="ticketSeat"></strong></div>
+          <div class="ticket-row"><span>Seat Position</span><strong id="ticketPosition"></strong></div>
+          <div class="ticket-row"><span>Total Fare</span><strong id="ticketFare"></strong></div>
+
+          <div class="ticket-actions">
+            <button onclick="window.print()" class="glow-btn">Print Ticket</button>
+            <a href="booking.html" class="glow-btn dark-btn">Book Another Ticket</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Royal Express. Student Project Demo.</p>
+  </footer>
+
+  <script src="ticket.js"></script>
+</body>
+</html>
